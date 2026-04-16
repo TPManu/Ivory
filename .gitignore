@@ -1,0 +1,22 @@
+/vendor/
+
+# PHPUnit
+/phpunit.result.cache
+
+# Coverage
+/coverage/
+
+# Logs & temp
+*.log
+*.cache
+*.tmp
+
+# Env
+.env
+.env.local
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
